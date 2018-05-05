@@ -1,6 +1,7 @@
 # Roadmap
 
 - [x] Linearità
-- [ ] Normalità (developing Feyn)
+- [x] Normalità
 - [ ] Multilevel
-- [ ] aggiungere...
+- [ ] Multivariato
+- [ ] Aggiungere immagini
